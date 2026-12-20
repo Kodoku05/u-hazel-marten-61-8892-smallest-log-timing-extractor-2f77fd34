@@ -2,4 +2,4 @@
 ![](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/Kodoku05/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/rank.svg)
 ![](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/Kodoku05/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/reward.svg)
 
-Sums the `took=<n>ms` values in a log file.
+Sums the `took=<n>ms` values in a log file. Only a lowercase `took=` immediately followed by digits and `ms` counts (leading zeros allowed, e.g. `took=007ms` adds 7, and it may sit inside a longer word such as `mytook=25ms`); spaced, signed, decimal, exponent, hex, or other-unit forms (`took= 12ms`, `took=-5ms`, `took=1.5ms`, `took=1e3ms`, `took=0x1fms`, `Took=5ms`, `took=12MS`) add nothing. Reads the sole file in `/input/` and writes the sum to the matching file in `/output/`.
